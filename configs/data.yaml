@@ -1,0 +1,35 @@
+#path: C:\Users\rajaj\PyCharmMiscProject\yolo
+#val: C:\Users\rajaj\PyCharmMiscProject\yolo\train_yolo\images\val
+
+train: /content/drive/MyDrive/Colab Notebooks/train_data/images/train
+val: /content/drive/MyDrive/Colab Notebooks/train_data/images/val
+
+# Number of classes
+nc: 19
+
+# Class names
+names:
+  0: Flat_3x0.5_Screwdriver
+  1: Flat_6x0.7_Screwdriver
+  2: Flat_6x0.9_Screwdriver
+
+  3: Socket_Torx_T10
+  4: Socket_Torx_T15
+  5: Socket_Torx_T20
+  6: Socket_Torx_T25
+
+  7: Socket_Wrench_4.5mm
+  8: Socket_Wrench_4mm
+  9: Socket_Wrench_5.5mm
+  10: Socket_Wrench_5mm
+  11: Socket_Wrench_6mm
+  12: Socket_Wrench_7mm
+  13: Socket_Wrench_8mm
+  14: Socket_Wrench_9mm
+
+  15: Wrench_6mm
+  16: Wrench_7mm
+  17: Wrench_8mm
+  18: Wrench_9mm
+
+

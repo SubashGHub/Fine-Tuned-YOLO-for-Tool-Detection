@@ -81,6 +81,6 @@ Each training run includes:
 - **mAP50-95 :** 0.9301472865046186
 - **precision :**  0.992148730811924
 - **recall :** 0.9976674365563255
-- **inference :** 700-740ms
+- **inference time:** 700-740ms (CPU-only)
 
 
